@@ -1,6 +1,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&text=Jaewook%20Kim&fontSize=50&fontAlign=80&height=200&fontColor=454545&desc=Web%20Developer&descAlign=90&descAlignY=30&animation=blink)
 ### Hello World 👋
-I'm a Web Developer who's got intesrest in Interective Web and Modern JS <br/>
+I'm a Full Stack Developer interested in Interactive Web and Modern JS. <br/>
+Recently I'm focusing on building intuitive interfaces and optimizing UX
 
 •  Sahmyook University 2019 ~ 2026 | Bachelor's Degree on Computer Science<br>
 •  GDGoC Sahmyook 2024 ~ 2026<br/>
